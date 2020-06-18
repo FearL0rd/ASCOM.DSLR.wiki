@@ -1,0 +1,21 @@
+# Install ASCOM.DSLR
+1. Download the installer from here [ASCOM.DSLR Installer](https://github.com/FearL0rd/ASCOM.DSLR/raw/master/DSLR.Camera%20Setup.exe)
+2. Run the installer
+
+# Test the installation (optional!)
+1. Connect your camera using a USB cable.
+2. Open Windows Explorer (not Internet Explorer!) and navigate to the installation folder (typically C:\Program Files (x86)\Common Files\ASCOM\Camera\ASCOM.DSLR.Camera), and click on the file "ASCOM.DLSR.Test.exe". 
+3. Click on the "Choose" button in the ASCOM DSLR TestAPP window that appears.  TODO: add image here
+4. In the "ASCOM Camera Chooser" window that appears, select "ASCOM Camera Driver for DSLR" and then click on the properties button.  TODO: add image of ASCOM Camera chooser
+5. In the properties window that appears, ensure that you have right option selected in the Camera Method drop down.  For Canon Camera, select "CanonSDK".  If have BackyardEOS Premium installed and want to use the BackyardEOS API, select "BackyardEOS".  For most Nikon cameras, select "Nikon", but some older and some cheaper Nikon camera require "Nikon Legacy".  For Pentax cameras, select "Pentax".  TODO: Add image of the properties window.
+6. Ensure that Image Mode is set to "RGGB".  Some application only work with RGGB mode, even though ASCOM is supposed to support them all.
+7. Set the ISO you wish the ISO dropdown.  Note that not all ISO values are supported by all camera.
+8. Click the "OK" button.  At this point, your camera will take a short test exposure so the driver can get the details of your specific camera.  Once the test exposure is complete, the properties window should close, and you should be back the "ASCOM Camera Chooser" window.  Click "OK" to return to close the "ASCOM Camera Chooser" window and go back to the ASCOM DSLR TestAPP.
+9. If the "Connect" Button is enabled, click on it.
+10. Click on the "Preview" checkbox.
+11. Set the "Exposure Test" dropdown to the length of the exposure you want to use to test (longer exposures are better when their is less light).
+12. Click the "Take Image" button.  The camera should now take an exposure, and then display it in the test window.  Note that the display is very slow, as the code to parse the image is not very optimized at all at this point.
+13. If an image appears on the window, everything is working properly!  Go use whatever ASCOM enabled camera control software you want. Sharpcap and  N.I.N.A. are the most used by the developers.
+
+
+
