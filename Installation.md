@@ -1,3 +1,6 @@
+# Install ASCOM Platform
+1. Download the ASCOM Platform from [here](https://ascom-standards.org/Downloads/Index.htm) and install it.
+
 # Install ASCOM.DSLR
 1. Download the installer from here [ASCOM.DSLR Installer](https://github.com/FearL0rd/ASCOM.DSLR/raw/master/DSLR.Camera%20Setup.exe)
 2. Run the installer
