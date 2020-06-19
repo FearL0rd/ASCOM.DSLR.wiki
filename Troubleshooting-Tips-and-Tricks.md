@@ -1,0 +1,6 @@
+In the event that you get errors testing or using the driver, try the following:
+1. Ensure that you camera is able to access bulb mode.  Setting your camera to manual mode usually does this.
+2. Turn off Autofocus (this can be on your attached lens, or in the camera settings)
+3. Ensure that you have the ASCOM Platform installed.
+
+If these steps don't help, set the drop down value for "Camera Log Level" to "Trace", rerun whatever is failing.  Logs will be generated under the folder "Documents\ASCOM\Logs YYYY-MM-DD\" (YYYY = current year, MM = current month, DD = Current date).  Save these logs, and get in touch with the developers who can review the logs (and hopefully fix whatever problem you are having!).
