@@ -4,7 +4,7 @@ This wiki is intended to document the ASCOM.DSLR driver, including installation 
 
 [Installation Instructions](Installation)
 
-[Troubleshooting-Tips-and-Tricks](Troubleshooting Tips and Tricks)
+[Troubleshooting Tips and Tricks](Troubleshooting-Tips-and-Tricks)
 
 
 
