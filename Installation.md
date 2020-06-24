@@ -21,7 +21,7 @@
 13. Click the "Take Image" button.  The camera should now take an exposure, and then display it in the test window.  Note that the display is very slow, as the code to parse the image is not very optimized at all at this point.
 14. If an image appears on the window, everything is working properly!  Go use whatever ASCOM enabled camera control software you want. Sharpcap and  N.I.N.A. are the most used by the developers.
 
-## Using LiveView with SharpCap (Only for Canon at the moment)
+## Using LiveView with SharpCap (Only for Canon and Nikon at the moment)
 
 1 - Open sharpcap.
 
