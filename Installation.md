@@ -33,6 +33,8 @@
 
 5 - Click ok.
 
+P. S. Please don't flip LV and Normal mode while sharpcap is working. Close the application and reverse the process. I recomend clear the profile in ASCOM before launch SC again 
+
 ### ## **#if you want to build the code yourself**
 
 **## Development environment preparation**
