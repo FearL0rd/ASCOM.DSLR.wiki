@@ -23,15 +23,17 @@
 
 ## Using LiveView with SharpCap (Only for Canon and Nikon at the moment)
 
-1 - Open sharpcap.
+1 - Run ClearDSLRSCProfile (this should be on your desktop)
 
-2 - With the camera connected but off. select the DSLR Driver.
+2 - Open sharpcap.
 
-3 - Check Liveview.
+3 - With the camera connected but off. select the DSLR Driver.
 
-4 - Turn on the Camera.
+4 - Check Liveview.
 
-5 - Click ok.
+5 - Turn on the Camera.
+
+6 - Click ok.
 
 P. S. Please don't flip LV and Normal mode while sharpcap is working. Close the application and reverse the process. I recomend clear the profile in ASCOM before launch SC again 
 
