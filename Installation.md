@@ -35,7 +35,7 @@
 
 6 - Click ok.
 
-P. S. Please don't flip LV and Normal mode while sharpcap is working. Close the application and reverse the process using the utility or ASCOM Profile Explorer.
+P. S. Please don't flip LV and Normal mode while sharpcap is working. Close the application and reverse the process using the utility(ClearDSLRSCProfile ) or ASCOM Profile Explorer.
 
 
 
