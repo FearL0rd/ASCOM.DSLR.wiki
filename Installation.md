@@ -7,7 +7,7 @@
 
 # Test the installation (optional!)
 1. Connect your camera using a USB cable.
-2. Make sure everything is in Manual(M) including the lens switch 
+2. Make sure everything is set to Manual(M) mode, including the camera, and lens autofocus switch (if using a lens).
 3. Open Windows Explorer (not Internet Explorer!) and navigate to the installation folder (typically C:\Program Files (x86)\Common Files\ASCOM\Camera\ASCOM.DSLR.Camera), and click on the file "ASCOM.DLSR.Test.exe". 
 4. Click on the "Choose" button in the ASCOM DSLR TestAPP window that appears.  TODO: add image here
 5. In the "ASCOM Camera Chooser" window that appears, select "ASCOM Camera Driver for DSLR" and then click on the properties button.  TODO: add image of ASCOM Camera chooser
