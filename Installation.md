@@ -1,3 +1,6 @@
+**Please make sure to join in our Discord Channel.**
+[https://discord.gg/Q8GtTKW](https://discord.gg/Q8GtTKW)
+
 # Install ASCOM Platform
 1. Download the ASCOM Platform from [here](https://ascom-standards.org/Downloads/Index.htm) and install it.
 
@@ -37,9 +40,6 @@
 
 P. S. Please don't flip LV and Normal mode while sharpcap is working. Close the application and reverse the process using the utility(ClearDSLRSCProfile ) or ASCOM Profile Explorer.
 
-
-**Please make sure to join in our Discord Channel.**
-[https://discord.gg/Q8GtTKW](https://discord.gg/Q8GtTKW)
 
 ### ## **#if you want to build the code yourself**
 
