@@ -30,7 +30,9 @@
 
 2 - Open sharpcap.
 
-3 - With the camera connected but off. select the DSLR Driver.
+3 - With the camera connected but off. Select the "ASCOM Camera Driver for DSLR", under the "Cameras" menu as shown in the following picture:
+
+![Sharpcap -> Cameras menu -> ASCOM Camera Driver for DSLR](https://github.com/FearL0rd/ASCOM.DSLR/blob/master/docs/images/Installation%20Instructions/Sharpcap%20Camera%20Selection%20Picture.png)
 
 4 - Check Liveview.
 
