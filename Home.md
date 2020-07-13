@@ -4,9 +4,11 @@ This wiki is intended to document the ASCOM.DSLR driver, including installation 
 
 [Installation Instructions](Installation)
 
+[Notes about Sharpcap](Notes-about-Sharpcap)
+
 [Troubleshooting Tips and Tricks](Troubleshooting-Tips-and-Tricks)
 
-[Notes about Sharpcap](Notes-about-Sharpcap)
+
 
 
 
