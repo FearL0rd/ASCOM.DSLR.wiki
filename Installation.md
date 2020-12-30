@@ -4,12 +4,12 @@
 # Install ASCOM Platform
 1. Download the ASCOM Platform from [here](https://ascom-standards.org/Downloads/Index.htm) and install it.  Direct download link for ASCOM Platform 6.5 (hopefully not broken!): [Download ASCOM 6.5](https://ascom-standards.org/Downloads/Index.htm)
 
+**A problem was found with SharpCap and latest ASCOM driver. SC is not able to connect to any ASCOM camera including the simulator V3 (other apps are working). If you use SC, I have uploaded the tested ASCOM versions to this location: https://github.com/FearL0rd/ASCOM.DSLR/tree/master/TESTED%20ASCOM**
+
 # Install ASCOM.DSLR
 1. Download the installer from here [ASCOM.DSLR Installer](https://github.com/FearL0rd/ASCOM.DSLR/raw/master/DSLR.Camera%20Setup.exe)
 2. Run the installer.  Note: you may the following window popping up when you run the installer.  If so, click on the "More info" link, and then click on the "Run anyway" button.
 3. NOTE: if the you Windows settings anything other than a period character (".") as a decimal separator, the driver will run into issues!
-
-**A problem was found with SharpCap and latest ASCOM driver. SC is not able to connect to any ASCOM camera including the simulator V3 (other apps are working). If you use SC, I have uploaded the tested ASCOM versions to this location: https://github.com/FearL0rd/ASCOM.DSLR/tree/master/TESTED%20ASCOM**
 
 ![Window Defender - Windows protected your PC popup window](https://github.com/FearL0rd/ASCOM.DSLR/blob/master/docs/images/Installation%20Instructions/Windows%20Protected%20your%20PC.png)
 
