@@ -7,6 +7,7 @@
 # Install ASCOM.DSLR
 1. Download the installer from here [ASCOM.DSLR Installer](https://github.com/FearL0rd/ASCOM.DSLR/raw/master/DSLR.Camera%20Setup.exe)
 2. Run the installer.  Note: you may the following window popping up when you run the installer.  If so, click on the "More info" link, and then click on the "Run anyway" button.
+3. NOTE: if the you Windows settings anything other than a period character (".") as a decimal separator, the driver will run into issues!
 
 ![Window Defender - Windows protected your PC popup window](https://github.com/FearL0rd/ASCOM.DSLR/blob/master/docs/images/Installation%20Instructions/Windows%20Protected%20your%20PC.png)
 
