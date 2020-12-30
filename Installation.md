@@ -9,6 +9,8 @@
 2. Run the installer.  Note: you may the following window popping up when you run the installer.  If so, click on the "More info" link, and then click on the "Run anyway" button.
 3. NOTE: if the you Windows settings anything other than a period character (".") as a decimal separator, the driver will run into issues!
 
+**A problem was found with SharpCap and latest ASCOM driver. SC is not able to connect to any ASCOM camera including the simulator V3 (other apps are working). If you use SC, I have uploaded the tested ASCOM versions to this location: https://github.com/FearL0rd/ASCOM.DSLR/tree/master/TESTED%20ASCOM**
+
 ![Window Defender - Windows protected your PC popup window](https://github.com/FearL0rd/ASCOM.DSLR/blob/master/docs/images/Installation%20Instructions/Windows%20Protected%20your%20PC.png)
 
 # Test the installation (optional!)
@@ -44,6 +46,7 @@
 6 - Click ok.
 
 P. S. Please don't flip LV and Normal mode while sharpcap is working. Close the application and reverse the process using the utility(ClearDSLRSCProfile ) or ASCOM Profile Explorer.
+
 
 
 ### ## **#if you want to build the code yourself**
