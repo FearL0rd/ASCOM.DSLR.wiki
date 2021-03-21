@@ -1,3 +1,5 @@
+If you are running into errors using Sharpcap 3.3 or lower, we strongly recommend trying the Sharpcap 4.0 beta (or higher).  Sharpcap was originally designed for cameras without a mechanical shutter, and the 4.0 beta is much more DSLR friendly!
+
 In the event that you get errors testing or using the driver, try the following:
 1. Ensure that you camera is able to access bulb mode.  Setting your camera to manual mode usually does this.
 2. Turn off Autofocus (this can be on your attached lens, or in the camera settings)
