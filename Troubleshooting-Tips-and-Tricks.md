@@ -9,3 +9,4 @@ If these steps don't help, set the drop down value in the properties window for 
 
 If you have issues taking exposures please make sure your regional settings are:
 ![](https://i.ibb.co/zfpN1v3/image.png)
+and looks like the example.
