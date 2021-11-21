@@ -2,9 +2,9 @@ We know the following cameras are compatible, and would appreciate any reports o
 
 Canon
 
-Canon Rebel XSi/450D
-Canon Rebel T2i/550D
-Canon 70D
+* Canon Rebel XSi/450D
+* Canon Rebel T2i/550D
+* Canon 70D
 
 Nikon
 5x00 series have been reported to work
