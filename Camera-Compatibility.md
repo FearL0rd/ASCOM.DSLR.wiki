@@ -7,5 +7,5 @@ Canon
 * Canon 70D
 
 Nikon
-5x00 series have been reported to work
-Some 3x00 series have been reported to work with Nikon Legacy mode
+* 5x00 series have been reported to work
+* Some 3x00 series have been reported to work with Nikon Legacy mode
