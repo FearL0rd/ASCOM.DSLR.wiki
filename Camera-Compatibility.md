@@ -9,3 +9,7 @@ Canon
 Nikon
 * 5x00 series have been reported to work
 * Some 3x00 series have been reported to work with Nikon Legacy mode
+
+Pentax
+TBD
+
