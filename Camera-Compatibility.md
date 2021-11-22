@@ -11,5 +11,5 @@ Nikon
 * Some 3x00 series have been reported to work with Nikon Legacy mode
 
 Pentax
-TBD
+* TBD
 
