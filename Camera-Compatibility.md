@@ -4,6 +4,7 @@ Canon
 
 * Canon Rebel XSi/450D
 * Canon Rebel T2i/550D
+* Canon Rebel T7/1300D
 * Canon 70D
 
 Nikon
