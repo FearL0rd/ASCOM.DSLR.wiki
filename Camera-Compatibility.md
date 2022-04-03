@@ -2,10 +2,15 @@ We know the following cameras are compatible, and would appreciate any reports o
 
 Canon
 
+Most Canon DSLRs newer than the Rebel XSi/450D should work, but the following have been either tested, or reported as working.
+
 * Canon Rebel XSi/450D
 * Canon Rebel T2i/550D
+* Canon Rebel T3i/600D
 * Canon Rebel T7/1300D
 * Canon 70D
+* Canon 6D
+* Canon 1Dx Mark II
 
 Nikon
 * 5x00 series have been reported to work
