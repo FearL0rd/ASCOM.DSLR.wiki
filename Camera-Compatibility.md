@@ -11,6 +11,7 @@ Most Canon DSLRs newer than the Rebel XSi/450D should work, but the following ha
 * Canon 70D
 * Canon 6D
 * Canon 1Dx Mark II
+* Canon 90D
 
 Nikon
 * 5x00 series have been reported to work
