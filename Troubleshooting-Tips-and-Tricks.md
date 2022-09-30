@@ -1,5 +1,11 @@
 If you are running into errors using Sharpcap 3.3 or lower, we strongly recommend trying the Sharpcap 4.0 beta (or higher).  Sharpcap was originally designed for cameras without a mechanical shutter, and the 4.0 beta is much more DSLR friendly!
 
+# Canon EOS Ra (and maybe other R series)
+One user has reported that their EOS Ra didn't work when plugged directly into a USB 3 port, but did work when plugged into a USB2 hub plugged into the same USB 3 port.
+
+# Nikon Issues on Windows 11
+It has been reported that the installation doesn't work correctly on Windows 11.
+
 # Turning on Logging
 In the event that you get errors testing or using the driver, try the following:
 1. Ensure that you camera is able to access bulb mode.  Setting your camera to manual mode usually does this.
