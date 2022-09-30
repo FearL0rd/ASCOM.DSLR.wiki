@@ -12,8 +12,13 @@ Most Canon DSLRs newer than the Rebel XSi/450D should work, but the following ha
 * Canon 6D
 * Canon 1Dx Mark II
 * Canon 90D
+* Canon EOS Ra (reportedly only with USB 2 hub plugged into a USB3 port, not directly via USB3 port)
+
 
 Nikon
+
+NOTE: Problems have been reported with Windows 11!
+
 * 5x00 series have been reported to work
 * Some 3x00 series have been reported to work with Nikon Legacy mode
 
