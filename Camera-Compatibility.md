@@ -17,7 +17,7 @@ Most Canon DSLRs newer than the Rebel XSi/450D should work, but the following ha
 
 Nikon
 
-NOTE: Problems have been reported with Windows 11!
+**NOTE: Problems have been reported with Nikon Cameras on Windows 11!**
 
 * 5x00 series have been reported to work
 * Some 3x00 series have been reported to work with Nikon Legacy mode
