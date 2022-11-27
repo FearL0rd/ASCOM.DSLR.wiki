@@ -13,6 +13,7 @@ Most Canon DSLRs newer than the Rebel XSi/450D should work, but the following ha
 * Canon 1Dx Mark II
 * Canon 90D
 * Canon EOS Ra (reportedly only with USB 2 hub plugged into a USB3 port, not directly via USB3 port)
+* Canon EOS R7 (including Region of Interest support)
 
 
 Nikon
